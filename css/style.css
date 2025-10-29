@@ -1,0 +1,112 @@
+/* section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box{
+    height: 300px;
+    width: 300px;
+    background-color: dodgerblue;
+    animation-name: jahed;
+    animation-duration: 1s;
+    animation-iteration-count: 3;
+    animation-direction:alternate;
+    animation-fill-mode: forwards;
+    
+}
+
+@keyframes jahed {
+    0%{
+        height: 300px;
+        width: 300px;
+        transform: rotate(0deg);
+    }
+    25%{
+        height: 300px;
+        width: 600px;
+        transform: rotate(360);
+    }
+     75%{
+        height: 600px;
+        width: 600px;
+        border-radius: 50%;
+    }
+     100%{
+        height: 300px;
+        width: 300px;
+    }
+    
+} */
+
+body{
+    background-color: #c9c0c08c;
+}
+
+
+
+.preloader{
+    display: flex;
+    gap: 17px;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+
+.preloader span{
+    height: 30px;
+    width: 30px;
+    background-color: rgba(255, 0, 0, 0.767);
+    border-radius: 50%;
+    animation-name: animation;
+    animation-duration: 0.80s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-delay: 0s;
+
+}
+
+.preloader span:nth-child(1){
+    background-color: 	#176ced;
+    animation-delay: .25s;
+}
+.preloader span:nth-child(2){
+    background-color: #ffb700;
+    animation-delay: 0.5s;
+}
+.preloader span:nth-child(3){
+    background-color: 	#009a57;
+    animation-delay: 0.75s;
+}
+.preloader span:nth-child(4){
+    background-color:#777777;
+    animation-delay: 0.90s;
+}
+
+
+
+
+
+@keyframes animation {
+    0%{
+       margin-top: 0px;
+    }
+    100%{
+       margin-top: -100px;
+    }
+}
+
+.line{
+    width: 300px;
+    display: flex;
+    border: 2px solid rgba(128, 128, 128, 0.801);
+    margin-left: 470px;
+    justify-content: center;
+    align-items: center;
+    margin-top: -300px;
+    box-shadow: 2px 3px 3px  solid rgba(159, 15, 15, 0.168);
+    
+}
